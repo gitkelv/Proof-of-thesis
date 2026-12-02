@@ -245,5 +245,18 @@
    "stablecoins": "holding"
   },
   "coverage": 0.17812151754689243
+ },
+ {
+  "asOf": "2026-12-01",
+  "verdict": "Thesis under pressure",
+  "claims": {
+   "demand": "holding",
+   "pricing": "holding",
+   "capture": "weakening",
+   "deflation": "weakening",
+   "liquidity": "weakening",
+   "stablecoins": "holding"
+  },
+  "coverage": 0.1775689621726898
  }
 ]
