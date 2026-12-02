@@ -235,15 +235,15 @@
  },
  {
   "asOf": "2026-11-30",
-  "verdict": "Thesis intact",
+  "verdict": "Thesis under pressure",
   "claims": {
    "demand": "holding",
    "pricing": "holding",
-   "capture": "holding",
+   "capture": "weakening",
    "deflation": "weakening",
    "liquidity": "weakening",
    "stablecoins": "holding"
   },
-  "coverage": 0.19443125677510528
+  "coverage": 0.17812151754689243
  }
 ]
