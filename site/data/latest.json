@@ -1,7 +1,7 @@
 {
  "modelVersion": "1.0.0",
- "asOf": "2026-12-05",
- "generatedAt": "2026-12-06T23:38:09.217Z",
+ "asOf": "2026-12-06",
+ "generatedAt": "2026-12-07T04:36:06.758Z",
  "fixture": false,
  "stale": [],
  "sources": {
@@ -47,39 +47,39 @@
   }
  },
  "metrics": {
-  "asOfTs": 1796428800,
-  "vol30": 5078076224,
-  "volPrev30": 4002196892,
-  "volChange30": 0.2688221896705225,
-  "vol30_90dAgo": 3221321798,
-  "fees30": 11064726,
-  "captured30": 2125481,
-  "captured30_90dAgo": 957483,
+  "asOfTs": 1796515200,
+  "vol30": 5115167136,
+  "volPrev30": 4024044605,
+  "volChange30": 0.27115070485159287,
+  "vol30_90dAgo": 3272428260,
+  "fees30": 10863462,
+  "captured30": 2114458,
+  "captured30_90dAgo": 965187,
   "captureSource": "holdersRevenue",
-  "feeBps": 21.789208180266968,
-  "takeRate": 0.19209522224047842,
-  "capturePerVolume": 0.0004185602787832434,
-  "price": 2.77647861594474,
-  "price90dAgo": 2.4375594949902792,
-  "supply": 1313670216.324352,
-  "marketCap": 3647377264.0280643,
+  "feeBps": 21.23774592533666,
+  "takeRate": 0.19463942525872507,
+  "capturePerVolume": 0.0004133702660698358,
+  "price": 2.810452675999758,
+  "price90dAgo": 2.3989180457945958,
+  "supply": 1313696019.240979,
+  "marketCap": 3692080492.726039,
   "inflationRate": 0.025,
-  "inflationTokensYr": 32841755.4081088,
-  "inflationUsdYr": 91184431.6007016,
-  "buybackUsdYr": 25860018.833333332,
-  "coverage": 0.2836012505574949,
-  "coverage90dAgo": 0.14641650458629796,
-  "coverageChange": 0.9369486476870523,
-  "tvlNow": 161370500,
-  "tvlChange30": -0.19443006400649399,
-  "stablecoinsNow": 132402288,
-  "stablecoinsChange90": 0.27110071608487085,
-  "dailyVolNow": 169269207.46666667,
-  "deflationDailyVolume": 596856350.7175031,
-  "deflationMultiple": 3.5260775403289992,
-  "growth90": 0.036186797296113626,
-  "growth180": 0.20214210769733776,
-  "mcapToCapture": 141.04310161316
+  "inflationTokensYr": 32842400.481024474,
+  "inflationUsdYr": 92302012.31815098,
+  "buybackUsdYr": 25725905.666666664,
+  "coverage": 0.27871446158717955,
+  "coverage90dAgo": 0.14996907388183714,
+  "coverageChange": 0.8584795809753605,
+  "tvlNow": 151479224,
+  "tvlChange30": -0.20389384724620752,
+  "stablecoinsNow": 134556258,
+  "stablecoinsChange90": 0.29193930831106174,
+  "dailyVolNow": 170505571.2,
+  "deflationDailyVolume": 611757173.3774829,
+  "deflationMultiple": 3.5879013751398343,
+  "growth90": 0.035837601930213125,
+  "growth180": 0.20420360029821039,
+  "mcapToCapture": 143.51605500559336
  },
  "claims": [
   {
@@ -90,7 +90,7 @@
    "kill": "Broken if 30-day volume falls more than 25% vs. the prior 30 days.",
    "breakAt": -0.25,
    "format": "pct",
-   "value": 0.2688221896705225,
+   "value": 0.27115070485159287,
    "status": "holding"
   },
   {
@@ -101,7 +101,7 @@
    "kill": "Broken if the fee rate drops below 4 bps.",
    "breakAt": 4,
    "format": "bps",
-   "value": 21.789208180266968,
+   "value": 21.23774592533666,
    "status": "holding"
   },
   {
@@ -112,7 +112,7 @@
    "kill": "Broken if NEAR's share falls below 10% of fees.",
    "breakAt": 0.1,
    "format": "pct",
-   "value": 0.19209522224047842,
+   "value": 0.19463942525872507,
    "status": "weakening"
   },
   {
@@ -123,7 +123,7 @@
    "kill": "Broken if coverage is under 5% and not rising. Holding needs 25%+ coverage or 50%+ growth in 90 days.",
    "breakAt": 0.05,
    "format": "pct",
-   "value": 0.2836012505574949,
+   "value": 0.27871446158717955,
    "status": "holding"
   },
   {
@@ -134,7 +134,7 @@
    "kill": "Broken if TVL falls more than 30% in 30 days.",
    "breakAt": -0.3,
    "format": "pct",
-   "value": -0.19443006400649399,
+   "value": -0.20389384724620752,
    "status": "weakening"
   },
   {
@@ -145,7 +145,7 @@
    "kill": "Broken if stablecoin supply on NEAR falls more than 15% in 90 days.",
    "breakAt": -0.15,
    "format": "pct",
-   "value": 0.27110071608487085,
+   "value": 0.29193930831106174,
    "status": "holding"
   }
  ],
@@ -163,271 +163,271 @@
    "label": "Bear",
    "monthlyGrowth": -0.03,
    "note": "Volume shrinks 3%/mo (or worse, if the trend is already negative).",
-   "captureRate": 0.0004185602787832434,
+   "captureRate": 0.0004133702660698358,
    "months": 12,
-   "volume": 50268369086.74299,
-   "buybackUsd": 21040342.57892612,
-   "buybackTokens": 7578067.577432726,
-   "netTokens": 25263687.830676075,
-   "netSupplyChangePct": 0.01923137749241499,
+   "volume": 50635535622.24475,
+   "buybackUsd": 20931224.83275596,
+   "buybackTokens": 7447634.685864307,
+   "netTokens": 25394765.795160167,
+   "netSupplyChangePct": 0.019330777762295904,
    "monthsToDeflation": null,
    "crossMonth": null,
    "path": [
     {
      "month": 1,
-     "volume": 4925733937.28,
-     "buybackUsd": 2061716.5699999998,
-     "netTokens": 1994247.6889949879
+     "volume": 4961712121.92,
+     "buybackUsd": 2051024.26,
+     "netTokens": 2007082.399222153
     },
     {
      "month": 2,
-     "volume": 4777961919.1616,
-     "buybackUsd": 1999865.0729,
-     "netTokens": 2016524.64684541
+     "volume": 4812860758.2624,
+     "buybackUsd": 1989493.5321999998,
+     "netTokens": 2028975.9284480498
     },
     {
      "month": 3,
-     "volume": 4634623061.586752,
-     "buybackUsd": 1939869.120713,
-     "netTokens": 2038133.29596032
+     "volume": 4668474935.514527,
+     "buybackUsd": 1929808.7262339997,
+     "netTokens": 2050212.6517971694
     },
     {
      "month": 4,
-     "volume": 4495584369.739149,
-     "buybackUsd": 1881673.0470916098,
-     "netTokens": 2059093.6856017825
+     "volume": 4528420687.449092,
+     "buybackUsd": 1871914.4644469798,
+     "netTokens": 2070812.2734458153
     },
     {
      "month": 5,
-     "volume": 4360716838.646975,
-     "buybackUsd": 1825222.8556788615,
-     "netTokens": 2079425.263554001
+     "volume": 4392568066.825619,
+     "buybackUsd": 1815757.0305135702,
+     "netTokens": 2090793.9064450022
     },
     {
      "month": 6,
-     "volume": 4229895333.4875655,
-     "buybackUsd": 1770466.1700084957,
-     "netTokens": 2099146.894167653
+     "volume": 4260791024.8208504,
+     "buybackUsd": 1761284.3195981632,
+     "netTokens": 2110176.0904542133
     },
     {
      "month": 7,
-     "volume": 4102998473.482938,
-     "buybackUsd": 1717352.1849082406,
-     "netTokens": 2118276.8758628955
+     "volume": 4132967294.0762243,
+     "buybackUsd": 1708445.790010218,
+     "netTokens": 2128976.8089431482
     },
     {
      "month": 8,
-     "volume": 3979908519.2784495,
-     "buybackUsd": 1665831.6193609934,
-     "netTokens": 2136832.9581072805
+     "volume": 4008978275.2539377,
+     "buybackUsd": 1657192.4163099115,
+     "netTokens": 2147213.5058774147
     },
     {
      "month": 9,
-     "volume": 3860511263.7000957,
-     "buybackUsd": 1615856.6707801633,
-     "netTokens": 2154832.3578843344
+     "volume": 3888708926.9963193,
+     "buybackUsd": 1607476.643820614,
+     "netTokens": 2164903.1019036537
     },
     {
      "month": 10,
-     "volume": 3744695925.7890935,
-     "buybackUsd": 1567380.9706567586,
-     "netTokens": 2172291.7756680762
+     "volume": 3772047659.18643,
+     "buybackUsd": 1559252.3445059957,
+     "netTokens": 2182062.010049105
     },
     {
      "month": 11,
-     "volume": 3632355048.0154204,
-     "buybackUsd": 1520359.5415370557,
-     "netTokens": 2189227.4109183056
+     "volume": 3658886229.4108367,
+     "buybackUsd": 1512474.7741708157,
+     "netTokens": 2198706.1509501934
     },
     {
      "month": 12,
-     "volume": 3523384396.574958,
-     "buybackUsd": 1474748.7552909441,
-     "netTokens": 2205654.9771110285
+     "volume": 3549119642.528512,
+     "buybackUsd": 1467100.5309456915,
+     "netTokens": 2214850.9676242485
     }
    ]
   },
   "base": {
    "label": "Base",
-   "monthlyGrowth": 0.10107105384866888,
+   "monthlyGrowth": 0.10210180014910519,
    "note": "Half of the trailing 180-day growth rate: the trend cools.",
-   "captureRate": 0.0004185602787832434,
+   "captureRate": 0.0004133702660698358,
    "months": 12,
-   "volume": 120338897177.61142,
-   "buybackUsd": 50369082.35112911,
-   "buybackTokens": 18141354.32625698,
-   "netTokens": 14700401.081851821,
-   "netSupplyChangePct": 0.0111903283633723,
-   "monthsToDeflation": 13.088301694242334,
+   "volume": 122086114255.36703,
+   "buybackUsd": 50466769.53317344,
+   "buybackTokens": 17956811.713693406,
+   "netTokens": 14885588.767331067,
+   "netSupplyChangePct": 0.011331075491826178,
+   "monthsToDeflation": 13.141118004690687,
    "crossMonth": null,
    "path": [
     {
      "month": 1,
-     "volume": 5591322739.483548,
-     "buybackUsd": 2340305.6046053222,
-     "netTokens": 1893908.7081703409
+     "volume": 5637434908.649143,
+     "buybackUsd": 2330347.968139677,
+     "netTokens": 1907694.9551548683
     },
     {
      "month": 2,
-     "volume": 6156443621.171176,
-     "buybackUsd": 2576842.758390728,
-     "netTokens": 1808715.4880868068
+     "volume": 6213027161.045627,
+     "buybackUsd": 2568280.690660547,
+     "netTokens": 1823035.0266840104
     },
     {
      "month": 3,
-     "volume": 6778681865.922862,
-     "buybackUsd": 2837286.97158359,
-     "netTokens": 1714911.6994686686
+     "volume": 6847388418.563669,
+     "buybackUsd": 2830506.772465176,
+     "netTokens": 1729731.1671157836
     },
     {
      "month": 4,
-     "volume": 7463810385.816546,
-     "buybackUsd": 3124054.555872641,
-     "netTokens": 1611627.0630798973
+     "volume": 7546519102.419155,
+     "buybackUsd": 3119506.6092681047,
+     "netTokens": 1626900.8155247811
     },
     {
      "month": 5,
-     "volume": 8218185567.237663,
-     "buybackUsd": 3439806.042115424,
-     "netTokens": 1497903.3396449364
+     "volume": 8317032287.63576,
+     "buybackUsd": 3438013.8496514093,
+     "netTokens": 1513571.2999263722
     },
     {
      "month": 6,
-     "volume": 9048806243.242294,
-     "buybackUsd": 3787470.8638270483,
-     "netTokens": 1372685.4396348093
+     "volume": 9166216256.101603,
+     "buybackUsd": 3789041.2526383735,
+     "netTokens": 1388670.6367753395
     },
     {
      "month": 7,
-     "volume": 9963378626.319206,
-     "buybackUsd": 4170274.5354551757,
-     "netTokens": 1234811.6345099416
+     "volume": 10102103436.405567,
+     "buybackUsd": 4175909.1853719717,
+     "netTokens": 1251017.3910767697
     },
     {
      "month": 8,
-     "volume": 10970387803.97459,
-     "buybackUsd": 4591768.577591898,
-     "netTokens": 1083002.7786029775
+     "volume": 11133546382.555037,
+     "buybackUsd": 4602277.030457634,
+     "netTokens": 1099309.5011960084
     },
     {
      "month": 9,
-     "volume": 12079176460.450884,
-     "buybackUsd": 5055863.466758314,
-     "netTokens": 915850.4416459359
+     "volume": 12270301510.257463,
+     "buybackUsd": 5072177.800052236,
+     "netTokens": 932111.9626615995
     },
     {
      "month": 10,
-     "volume": 13300031554.93269,
-     "buybackUsd": 5566864.915458561,
-     "netTokens": 731803.841839378
+     "volume": 13523121382.827036,
+     "buybackUsd": 5590056.284113898,
+     "netTokens": 747843.2544623276
     },
     {
      "month": 11,
-     "volume": 14644279760.410282,
-     "buybackUsd": 6129513.819097136,
-     "netTokens": 529155.4582331078
+     "volume": 14903856419.648533,
+     "buybackUsd": 6160811.093656744,
+     "netTokens": 544760.3794447607
     },
     {
      "month": 12,
-     "volume": 16124392548.649681,
-     "buybackUsd": 6749030.240373263,
-     "netTokens": 306025.18893502187
+     "volume": 16425566989.258444,
+     "buybackUsd": 6789840.9966976745,
+     "netTokens": 320942.37730844365
     }
    ]
   },
   "bull": {
    "label": "Bull",
-   "monthlyGrowth": 0.20214210769733776,
+   "monthlyGrowth": 0.20420360029821039,
    "note": "The trailing 180-day growth rate continues.",
-   "captureRate": 0.0004185602787832434,
+   "captureRate": 0.0004133702660698358,
    "months": 12,
-   "volume": 244886264488.91617,
-   "buybackUsd": 102499663.13466783,
-   "buybackTokens": 36917144.81286964,
-   "netTokens": -4075389.4047608376,
-   "netSupplyChangePct": -0.003102292610518166,
-   "monthsToDeflation": 6.844929236944899,
+   "volume": 250311294449.44757,
+   "buybackUsd": 103471246.38685316,
+   "buybackTokens": 36816576.65701327,
+   "netTokens": -3974176.1759887934,
+   "netSupplyChangePct": -0.003025187043106802,
+   "monthsToDeflation": 6.875353625202564,
    "crossMonth": 7,
    "path": [
     {
      "month": 1,
-     "volume": 6104569254.967098,
-     "buybackUsd": 2555130.209210645,
-     "netTokens": 1816535.6632739638
+     "volume": 6159702681.2982855,
+     "buybackUsd": 2546237.936279353,
+     "netTokens": 1830878.1597740748
     },
     {
      "month": 2,
-     "volume": 7338559750.750514,
-     "buybackUsd": 3071629.6151416246,
-     "netTokens": 1630508.8727325813
+     "volume": 7417536145.585936,
+     "buybackUsd": 3066188.8900834825,
+     "netTokens": 1645872.0366522302
     },
     {
      "month": 3,
-     "volume": 8821991686.230072,
-     "buybackUsd": 3692535.2996119144,
-     "netTokens": 1406878.2346629929
+     "volume": 8932223731.856693,
+     "buybackUsd": 3692315.700632903,
+     "netTokens": 1423086.997111691
     },
     {
      "month": 4,
-     "volume": 10605287679.77301,
-     "buybackUsd": 4438952.167822287,
-     "netTokens": 1138042.4280683172
+     "volume": 10756215976.570948,
+     "buybackUsd": 4446299.860139751,
+     "netTokens": 1154808.4504043942
     },
     {
      "month": 5,
-     "volume": 12749062884.098936,
-     "buybackUsd": 5336251.314993552,
-     "netTokens": 814863.5849040798
+     "volume": 12952674004.571865,
+     "buybackUsd": 5354250.299585718,
+     "netTokens": 831746.458576696
     },
     {
      "month": 6,
-     "volume": 15326185326.656593,
-     "buybackUsd": 6414932.403009038,
-     "netTokens": 426356.68921943614
+     "volume": 15597656669.794481,
+     "buybackUsd": 6447607.487658894,
+     "netTokens": 442714.04489827016
     },
     {
      "month": 7,
-     "volume": 18424252731.54697,
-     "buybackUsd": 7711660.359689234,
-     "netTokens": -40683.80921385111
+     "volume": 18782754317.981907,
+     "buybackUsd": 7764232.149948538,
+     "netTokens": -25760.188285992015
     },
     {
      "month": 8,
-     "volume": 22148570011.450306,
-     "buybackUsd": 9270511.638642825,
-     "netTokens": -602132.8583804583
+     "volume": 22618260373.230568,
+     "buybackUsd": 9349716.308519144,
+     "netTokens": -589898.5465334239
     },
     {
      "month": 9,
-     "volume": 26625728636.046917,
-     "buybackUsd": 11144472.400710784,
-     "netTokens": -1277074.4017102686
+     "volume": 27236990573.926594,
+     "buybackUsd": 11258962.040485645,
+     "netTokens": -1269235.9886013027
     },
     {
      "month": 10,
-     "volume": 32007909541.514805,
-     "buybackUsd": 13397239.540965274,
-     "netTokens": -2088450.0511812624
+     "volume": 32798882110.410824,
+     "buybackUsd": 13558082.6247737,
+     "netTokens": -2087296.5821568202
     },
     {
      "month": 11,
-     "volume": 38478055839.222336,
-     "buybackUsd": 16105385.779102108,
-     "netTokens": -3063838.884570618
+     "volume": 39496531923.11328,
+     "buybackUsd": 16326691.909893101,
+     "netTokens": -3072408.094178466
     },
     {
      "month": 12,
-     "volume": 46256091146.6586,
-     "buybackUsd": 19360962.40576854,
-     "netTokens": -4236394.872565747
+     "volume": 47561865941.10621,
+     "buybackUsd": 19660661.178852934,
+     "netTokens": -4258682.923650144
     }
    ]
   }
  },
  "history": [
   {
-   "ts": 1780704000,
-   "date": "2026-06-06",
+   "ts": 1780790400,
+   "date": "2026-06-07",
    "verdict": "holding",
    "claims": {
     "demand": "holding",
@@ -438,19 +438,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": 0.28721817652837833,
-    "pricing": 13.744715877413112,
-    "capture": 0.25976537280128437,
-    "deflation": 0.16531673189677362,
-    "liquidity": 0.07977902652483992,
-    "stablecoins": -0.04854063281953569
+    "demand": 0.32703175763868275,
+    "pricing": 13.642047904162085,
+    "capture": 0.26276697332361737,
+    "deflation": 0.1657964411022889,
+    "liquidity": 0.09567529910593886,
+    "stablecoins": -0.04854421982149182
    },
-   "coverage": 0.16531673189677362,
-   "vol30": 2287586028
+   "coverage": 0.1657964411022889,
+   "vol30": 2300584943
   },
   {
-   "ts": 1781308800,
-   "date": "2026-06-13",
+   "ts": 1781395200,
+   "date": "2026-06-14",
    "verdict": "holding",
    "claims": {
     "demand": "holding",
@@ -461,19 +461,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": 0.5148421099562537,
-    "pricing": 12.47255344706366,
-    "capture": 0.27895317419003,
-    "deflation": 0.15103325251528346,
-    "liquidity": 0.21089055339642493,
-    "stablecoins": -0.029637279090890534
+    "demand": 0.505240834041542,
+    "pricing": 12.396573811921309,
+    "capture": 0.2812708429573993,
+    "deflation": 0.15025794198604092,
+    "liquidity": 0.22464747354147674,
+    "stablecoins": -0.038249978355795466
    },
-   "coverage": 0.15103325251528346,
-   "vol30": 2458130176
+   "coverage": 0.15025794198604092,
+   "vol30": 2439466780
   },
   {
-   "ts": 1781913600,
-   "date": "2026-06-20",
+   "ts": 1782000000,
+   "date": "2026-06-21",
    "verdict": "holding",
    "claims": {
     "demand": "holding",
@@ -484,19 +484,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": 0.5409566532756922,
-    "pricing": 11.925695149963907,
-    "capture": 0.28641645260615556,
-    "deflation": 0.1474670089992792,
-    "liquidity": 0.24389220352463536,
-    "stablecoins": -0.03905916913876717
+    "demand": 0.5068039266379947,
+    "pricing": 11.903904164537026,
+    "capture": 0.2839356358775637,
+    "deflation": 0.1425448493858334,
+    "liquidity": 0.18174601888185182,
+    "stablecoins": -0.03869493254938028
    },
-   "coverage": 0.1474670089992792,
-   "vol30": 2523679301
+   "coverage": 0.1425448493858334,
+   "vol30": 2488696111
   },
   {
-   "ts": 1782518400,
-   "date": "2026-06-27",
+   "ts": 1782604800,
+   "date": "2026-06-28",
    "verdict": "holding",
    "claims": {
     "demand": "holding",
@@ -507,42 +507,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": 0.27520525285901387,
-    "pricing": 12.418535213872437,
-    "capture": 0.2241592678108915,
-    "deflation": 0.13387372437103923,
-    "liquidity": -0.015179140680847136,
-    "stablecoins": -0.053960769237356265
+    "demand": 0.27348706055044736,
+    "pricing": 12.442657384774854,
+    "capture": 0.22297426960988626,
+    "deflation": 0.1312599134227465,
+    "liquidity": -0.046766039350323085,
+    "stablecoins": -0.05418350149068307
    },
-   "coverage": 0.13387372437103923,
-   "vol30": 2394532003
+   "coverage": 0.1312599134227465,
+   "vol30": 2387160482
   },
   {
-   "ts": 1783123200,
-   "date": "2026-07-04",
-   "verdict": "weakening",
-   "claims": {
-    "demand": "holding",
-    "pricing": "holding",
-    "capture": "weakening",
-    "deflation": "weakening",
-    "liquidity": "holding",
-    "stablecoins": "weakening"
-   },
-   "values": {
-    "demand": 0.06363326619814358,
-    "pricing": 13.68272146032066,
-    "capture": 0.17414486375528715,
-    "deflation": 0.10163843831801471,
-    "liquidity": -0.014269388119193871,
-    "stablecoins": -0.0685294060184336
-   },
-   "coverage": 0.10163843831801471,
-   "vol30": 2275803837
-  },
-  {
-   "ts": 1783728000,
-   "date": "2026-07-11",
+   "ts": 1783209600,
+   "date": "2026-07-05",
    "verdict": "weakening",
    "claims": {
     "demand": "weakening",
@@ -553,19 +530,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": -0.13174806875643175,
-    "pricing": 14.7180973111209,
-    "capture": 0.1291387855899414,
-    "deflation": 0.08050490702854851,
-    "liquidity": 0.09229042746572458,
-    "stablecoins": -0.06115223886134713
+    "demand": -0.08041510707919275,
+    "pricing": 14.038431863390716,
+    "capture": 0.13934044367413678,
+    "deflation": 0.07790699670152477,
+    "liquidity": 0.08508694285043439,
+    "stablecoins": -0.06854237004835206
    },
-   "coverage": 0.08050490702854851,
-   "vol30": 2114625236
+   "coverage": 0.07790699670152477,
+   "vol30": 2099353424
   },
   {
-   "ts": 1784332800,
-   "date": "2026-07-18",
+   "ts": 1783814400,
+   "date": "2026-07-12",
    "verdict": "weakening",
    "claims": {
     "demand": "weakening",
@@ -576,19 +553,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": -0.1765335168516602,
-    "pricing": 14.90998246831626,
-    "capture": 0.13424029382731306,
-    "deflation": 0.08193386154728871,
-    "liquidity": -0.017732963242077182,
-    "stablecoins": -0.10360912847303816
+    "demand": -0.17120711662993382,
+    "pricing": 14.828356594917397,
+    "capture": 0.1294268339500622,
+    "deflation": 0.07816372680233395,
+    "liquidity": 0.025086630532069165,
+    "stablecoins": -0.06128794666983217
    },
-   "coverage": 0.08193386154728871,
-   "vol30": 2116431060
+   "coverage": 0.07816372680233395,
+   "vol30": 2057027008
   },
   {
-   "ts": 1784937600,
-   "date": "2026-07-25",
+   "ts": 1784419200,
+   "date": "2026-07-19",
    "verdict": "weakening",
    "claims": {
     "demand": "weakening",
@@ -599,19 +576,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": -0.13529476678646946,
-    "pricing": 15.192634115060494,
-    "capture": 0.14349484624759407,
-    "deflation": 0.09706524174693446,
-    "liquidity": 0.05600849156677046,
-    "stablecoins": -0.11630667360641112
+    "demand": -0.17085271164386762,
+    "pricing": 14.900082573430689,
+    "capture": 0.13583235282622766,
+    "deflation": 0.08327119381595405,
+    "liquidity": 0.008023083256380792,
+    "stablecoins": -0.10451222802373372
    },
-   "coverage": 0.09706524174693446,
-   "vol30": 2134954989
+   "coverage": 0.08327119381595405,
+   "vol30": 2112190308
   },
   {
-   "ts": 1785542400,
-   "date": "2026-08-01",
+   "ts": 1785024000,
+   "date": "2026-07-26",
    "verdict": "weakening",
    "claims": {
     "demand": "weakening",
@@ -622,42 +599,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": -0.12430610017764021,
-    "pricing": 14.57404837477752,
-    "capture": 0.16195592428315933,
-    "deflation": 0.10909688194825239,
-    "liquidity": 0.11377125555963707,
-    "stablecoins": -0.1029560669914481
+    "demand": -0.12921239347412294,
+    "pricing": 15.177215543637427,
+    "capture": 0.1450765639534108,
+    "deflation": 0.09726780550287725,
+    "liquidity": 0.13879966671586574,
+    "stablecoins": -0.1161309807241494
    },
-   "coverage": 0.10909688194825239,
-   "vol30": 2065970225
+   "coverage": 0.09726780550287725,
+   "vol30": 2122884129
   },
   {
-   "ts": 1786147200,
-   "date": "2026-08-08",
-   "verdict": "holding",
-   "claims": {
-    "demand": "weakening",
-    "pricing": "holding",
-    "capture": "weakening",
-    "deflation": "holding",
-    "liquidity": "holding",
-    "stablecoins": "holding"
-   },
-   "values": {
-    "demand": -0.07123518161499809,
-    "pricing": 13.67388413742,
-    "capture": 0.17117576065878864,
-    "deflation": 0.10833764923308603,
-    "liquidity": 0.01850153748979544,
-    "stablecoins": 0.057959213448933955
-   },
-   "coverage": 0.10833764923308603,
-   "vol30": 1995426444
-  },
-  {
-   "ts": 1786752000,
-   "date": "2026-08-15",
+   "ts": 1785628800,
+   "date": "2026-08-02",
    "verdict": "weakening",
    "claims": {
     "demand": "weakening",
@@ -668,19 +622,65 @@
     "stablecoins": "holding"
    },
    "values": {
-    "demand": -0.1146999426872013,
-    "pricing": 13.196236300688138,
-    "capture": 0.17743523824655758,
-    "deflation": 0.10271834459814269,
-    "liquidity": -0.07097739260615166,
-    "stablecoins": 0.0501213115706467
+    "demand": -0.13357738619748627,
+    "pricing": 14.446797109339123,
+    "capture": 0.16252135895453287,
+    "deflation": 0.10411903880023259,
+    "liquidity": 0.0966880392012861,
+    "stablecoins": 0.06572098685271222
    },
-   "coverage": 0.10271834459814269,
-   "vol30": 1902999418
+   "coverage": 0.10411903880023259,
+   "vol30": 2030343458
   },
   {
-   "ts": 1787356800,
-   "date": "2026-08-22",
+   "ts": 1786233600,
+   "date": "2026-08-09",
+   "verdict": "weakening",
+   "claims": {
+    "demand": "weakening",
+    "pricing": "holding",
+    "capture": "weakening",
+    "deflation": "weakening",
+    "liquidity": "holding",
+    "stablecoins": "holding"
+   },
+   "values": {
+    "demand": -0.09467098030886811,
+    "pricing": 13.70891736017072,
+    "capture": 0.17529251253758477,
+    "deflation": 0.10787111668528901,
+    "liquidity": 0.01902101809302814,
+    "stablecoins": 0.057973203015956765
+   },
+   "coverage": 0.10787111668528901,
+   "vol30": 1954162338
+  },
+  {
+   "ts": 1786838400,
+   "date": "2026-08-16",
+   "verdict": "weakening",
+   "claims": {
+    "demand": "weakening",
+    "pricing": "holding",
+    "capture": "weakening",
+    "deflation": "weakening",
+    "liquidity": "holding",
+    "stablecoins": "holding"
+   },
+   "values": {
+    "demand": -0.11377034482745918,
+    "pricing": 13.08103487992704,
+    "capture": 0.1752734821919886,
+    "deflation": 0.10058168098954298,
+    "liquidity": -0.0553929630733796,
+    "stablecoins": 0.06148853374530905
+   },
+   "coverage": 0.10058168098954298,
+   "vol30": 1894935701
+  },
+  {
+   "ts": 1787443200,
+   "date": "2026-08-23",
    "verdict": "holding",
    "claims": {
     "demand": "holding",
@@ -691,19 +691,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": 0.023414442154569448,
-    "pricing": 13.543310234252944,
-    "capture": 0.1852840509360451,
-    "deflation": 0.11093372026248241,
-    "liquidity": 0.14150106812037144,
-    "stablecoins": -0.0368334104117064
+    "demand": 0.06263081341378207,
+    "pricing": 13.822831997624935,
+    "capture": 0.18476516336777188,
+    "deflation": 0.11986498453635318,
+    "liquidity": 0.17543109216132757,
+    "stablecoins": -0.03732228554271677
    },
-   "coverage": 0.11093372026248241,
-   "vol30": 2239699119
+   "coverage": 0.11986498453635318,
+   "vol30": 2290712931
   },
   {
-   "ts": 1787961600,
-   "date": "2026-08-29",
+   "ts": 1788048000,
+   "date": "2026-08-30",
    "verdict": "weakening",
    "claims": {
     "demand": "holding",
@@ -714,19 +714,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": 0.24166308694541994,
-    "pricing": 13.89344636214101,
-    "capture": 0.1865098964584308,
-    "deflation": 0.13733232924585426,
-    "liquidity": 0.21612271749136536,
-    "stablecoins": -0.023760023625704396
+    "demand": 0.25973783612591195,
+    "pricing": 13.956099386878746,
+    "capture": 0.18883289959783836,
+    "deflation": 0.13896504066311652,
+    "liquidity": 0.24182207653003296,
+    "stablecoins": -0.024815508628834082
    },
-   "coverage": 0.13733232924585426,
-   "vol30": 2653715215
+   "coverage": 0.13896504066311652,
+   "vol30": 2653668405
   },
   {
-   "ts": 1788566400,
-   "date": "2026-09-05",
+   "ts": 1788652800,
+   "date": "2026-09-06",
    "verdict": "holding",
    "claims": {
     "demand": "holding",
@@ -737,19 +737,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": 0.5505534022391121,
-    "pricing": 13.230374404350037,
-    "capture": 0.2181755592648501,
-    "deflation": 0.15486758338416085,
-    "liquidity": 0.40413751104941964,
-    "stablecoins": -0.09473806706508658
+    "demand": 0.5968146105284804,
+    "pricing": 13.214494753808511,
+    "capture": 0.22492948951962666,
+    "deflation": 0.16349701048397708,
+    "liquidity": 0.4097620012760408,
+    "stablecoins": -0.09489788025340684
    },
-   "coverage": 0.15486758338416085,
-   "vol30": 3152974264
+   "coverage": 0.16349701048397708,
+   "vol30": 3221321798
   },
   {
-   "ts": 1789171200,
-   "date": "2026-09-12",
+   "ts": 1789257600,
+   "date": "2026-09-13",
    "verdict": "weakening",
    "claims": {
     "demand": "holding",
@@ -760,19 +760,19 @@
     "stablecoins": "broken"
    },
    "values": {
-    "demand": 0.8428055862883921,
-    "pricing": 13.320514005927368,
-    "capture": 0.21726091618354954,
-    "deflation": 0.16583883414142744,
-    "liquidity": 0.5389380146722624,
-    "stablecoins": -0.30408292923412295
+    "demand": 0.8692360727771815,
+    "pricing": 13.291907014080884,
+    "capture": 0.22024314867641157,
+    "deflation": 0.16966053435620393,
+    "liquidity": 0.5207261160992973,
+    "stablecoins": -0.3042865626462695
    },
-   "coverage": 0.16583883414142744,
-   "vol30": 3647809685
+   "coverage": 0.16966053435620393,
+   "vol30": 3657218633
   },
   {
-   "ts": 1789776000,
-   "date": "2026-09-19",
+   "ts": 1789862400,
+   "date": "2026-09-20",
    "verdict": "weakening",
    "claims": {
     "demand": "holding",
@@ -783,19 +783,19 @@
     "stablecoins": "broken"
    },
    "values": {
-    "demand": 1.012968314557468,
-    "pricing": 14.400986058594457,
-    "capture": 0.21824284867715443,
-    "deflation": 0.13617737506819677,
-    "liquidity": 0.7884849698725414,
-    "stablecoins": -0.3096237677926432
+    "demand": 0.9150702380992568,
+    "pricing": 14.26436800807422,
+    "capture": 0.21886546329200524,
+    "deflation": 0.13846954823058732,
+    "liquidity": 0.7565321161751697,
+    "stablecoins": -0.31002308934788847
    },
-   "coverage": 0.13617737506819677,
-   "vol30": 4178573589
+   "coverage": 0.13846954823058732,
+   "vol30": 4131727390
   },
   {
-   "ts": 1790380800,
-   "date": "2026-09-26",
+   "ts": 1790467200,
+   "date": "2026-09-27",
    "verdict": "weakening",
    "claims": {
     "demand": "holding",
@@ -806,19 +806,19 @@
     "stablecoins": "broken"
    },
    "values": {
-    "demand": 0.7142482689467551,
-    "pricing": 14.934570193147286,
-    "capture": 0.24654373857183726,
-    "deflation": 0.12382560611508515,
-    "liquidity": 1.1939683596169859,
-    "stablecoins": -0.2478436077296493
+    "demand": 0.6821089599868326,
+    "pricing": 14.989140419332404,
+    "capture": 0.2482586660202281,
+    "deflation": 0.12368797302121862,
+    "liquidity": 1.2389558028481127,
+    "stablecoins": -0.24736192328580264
    },
-   "coverage": 0.12382560611508515,
-   "vol30": 4486971445
+   "coverage": 0.12368797302121862,
+   "vol30": 4496936990
   },
   {
-   "ts": 1790985600,
-   "date": "2026-10-03",
+   "ts": 1791072000,
+   "date": "2026-10-04",
    "verdict": "holding",
    "claims": {
     "demand": "holding",
@@ -829,19 +829,19 @@
     "stablecoins": "weakening"
    },
    "values": {
-    "demand": 0.5620371116902074,
-    "pricing": 15.77488740020156,
-    "capture": 0.2534669464390654,
-    "deflation": 0.14557014892874887,
-    "liquidity": 0.9383932795053149,
-    "stablecoins": -0.08151102090492268
+    "demand": 0.447831368580609,
+    "pricing": 16.44283412824521,
+    "capture": 0.255891524283,
+    "deflation": 0.14812187523725606,
+    "liquidity": 0.850099010088889,
+    "stablecoins": -0.08162242484256466
    },
-   "coverage": 0.14557014892874887,
-   "vol30": 4684846752
+   "coverage": 0.14812187523725606,
+   "vol30": 4539818952
   },
   {
-   "ts": 1791590400,
-   "date": "2026-10-10",
+   "ts": 1791676800,
+   "date": "2026-10-11",
    "verdict": "holding",
    "claims": {
     "demand": "holding",
@@ -852,19 +852,19 @@
     "stablecoins": "holding"
    },
    "values": {
-    "demand": 0.3481204683926131,
-    "pricing": 16.848581888565416,
-    "capture": 0.2716098037148185,
-    "deflation": 0.1528496856496817,
-    "liquidity": 0.6207152048376128,
-    "stablecoins": 0.1405543944653067
+    "demand": 0.3138338874329909,
+    "pricing": 16.854768200111796,
+    "capture": 0.27842089213357774,
+    "deflation": 0.15658363718275772,
+    "liquidity": 0.7275330571796115,
+    "stablecoins": 0.1406664302069136
    },
-   "coverage": 0.1528496856496817,
-   "vol30": 4762018580
+   "coverage": 0.15658363718275772,
+   "vol30": 4737540680
   },
   {
-   "ts": 1792195200,
-   "date": "2026-10-17",
+   "ts": 1792281600,
+   "date": "2026-10-18",
    "verdict": "holding",
    "claims": {
     "demand": "holding",
@@ -875,19 +875,42 @@
     "stablecoins": "holding"
    },
    "values": {
-    "demand": 0.11984099105123591,
-    "pricing": 16.943549886944055,
-    "capture": 0.3085378269806762,
-    "deflation": 0.18421145065739397,
-    "liquidity": 0.48083257916005206,
-    "stablecoins": 0.2003072788448932
+    "demand": 0.07353869166590488,
+    "pricing": 16.918100029420152,
+    "capture": 0.30441373892384843,
+    "deflation": 0.17313609053784132,
+    "liquidity": 0.35478914701538966,
+    "stablecoins": 0.20130579050321473
    },
-   "coverage": 0.18421145065739397,
-   "vol30": 4585337814
+   "coverage": 0.17313609053784132,
+   "vol30": 4496299222
   },
   {
-   "ts": 1792800000,
-   "date": "2026-10-24",
+   "ts": 1792886400,
+   "date": "2026-10-25",
+   "verdict": "holding",
+   "claims": {
+    "demand": "weakening",
+    "pricing": "holding",
+    "capture": "holding",
+    "deflation": "holding",
+    "liquidity": "weakening",
+    "stablecoins": "holding"
+   },
+   "values": {
+    "demand": -0.1252965691020954,
+    "pricing": 16.366495219067897,
+    "capture": 0.3227465781888308,
+    "deflation": 0.17347787475411816,
+    "liquidity": -0.137823549162973,
+    "stablecoins": 0.19270372981467476
+   },
+   "coverage": 0.17347787475411816,
+   "vol30": 3959471416
+  },
+  {
+   "ts": 1793491200,
+   "date": "2026-11-01",
    "verdict": "holding",
    "claims": {
     "demand": "weakening",
@@ -898,19 +921,42 @@
     "stablecoins": "holding"
    },
    "values": {
-    "demand": -0.09423424594048269,
-    "pricing": 16.341341037540936,
-    "capture": 0.32077906225252645,
-    "deflation": 0.17507934470269917,
-    "liquidity": -0.06069726916761098,
-    "stablecoins": 0.20039642745628794
+    "demand": -0.20079151704360831,
+    "pricing": 15.985842596283712,
+    "capture": 0.34283476419177633,
+    "deflation": 0.17700459989674439,
+    "liquidity": -0.09534684022942586,
+    "stablecoins": 0.00993096086646239
    },
-   "coverage": 0.17507934470269917,
-   "vol30": 4050704275
+   "coverage": 0.17700459989674439,
+   "vol30": 3818396161
   },
   {
-   "ts": 1793404800,
-   "date": "2026-10-31",
+   "ts": 1794096000,
+   "date": "2026-11-08",
+   "verdict": "holding",
+   "claims": {
+    "demand": "weakening",
+    "pricing": "holding",
+    "capture": "holding",
+    "deflation": "holding",
+    "liquidity": "holding",
+    "stablecoins": "holding"
+   },
+   "values": {
+    "demand": -0.21953527677271234,
+    "pricing": 15.5627218535139,
+    "capture": 0.3214298687617733,
+    "deflation": 0.18715331284169212,
+    "liquidity": -0.06390392644914367,
+    "stablecoins": 0.019413157700062023
+   },
+   "coverage": 0.18715331284169212,
+   "vol30": 3714703671
+  },
+  {
+   "ts": 1794700800,
+   "date": "2026-11-15",
    "verdict": "holding",
    "claims": {
     "demand": "weakening",
@@ -921,19 +967,19 @@
     "stablecoins": "holding"
    },
    "values": {
-    "demand": -0.1951725200855714,
-    "pricing": 16.011687635741485,
-    "capture": 0.3426579071678627,
-    "deflation": 0.17741009811487227,
-    "liquidity": -0.17597966101664864,
-    "stablecoins": 0.003892773759074375
+    "demand": -0.17861343077084102,
+    "pricing": 17.27799898975578,
+    "capture": 0.25126011542888355,
+    "deflation": 0.20155062734993254,
+    "liquidity": -0.270504326931548,
+    "stablecoins": 0.03729357058216043
    },
-   "coverage": 0.17741009811487227,
-   "vol30": 3860604916
+   "coverage": 0.20155062734993254,
+   "vol30": 3908181731
   },
   {
-   "ts": 1794009600,
-   "date": "2026-11-07",
+   "ts": 1795305600,
+   "date": "2026-11-22",
    "verdict": "holding",
    "claims": {
     "demand": "weakening",
@@ -944,65 +990,19 @@
     "stablecoins": "holding"
    },
    "values": {
-    "demand": -0.1743746067325994,
-    "pricing": 15.262694611799873,
-    "capture": 0.32745947622453864,
-    "deflation": 0.19444209860679962,
-    "liquidity": -0.1321602137339012,
-    "stablecoins": 0.016585202410244193
+    "demand": -0.01001749655444506,
+    "pricing": 18.227124941146148,
+    "capture": 0.22488110322607674,
+    "deflation": 0.21696262608542724,
+    "liquidity": -0.28612795927696744,
+    "stablecoins": 0.13849710826887662
    },
-   "coverage": 0.19444209860679962,
-   "vol30": 3882727887
+   "coverage": 0.21696262608542724,
+   "vol30": 4099054033
   },
   {
-   "ts": 1794614400,
-   "date": "2026-11-14",
-   "verdict": "holding",
-   "claims": {
-    "demand": "weakening",
-    "pricing": "holding",
-    "capture": "holding",
-    "deflation": "holding",
-    "liquidity": "weakening",
-    "stablecoins": "holding"
-   },
-   "values": {
-    "demand": -0.19837235122870378,
-    "pricing": 16.94627730310335,
-    "capture": 0.2614247084243984,
-    "deflation": 0.21420549607954967,
-    "liquidity": -0.15912480827899111,
-    "stablecoins": 0.046143589215805525
-   },
-   "coverage": 0.21420549607954967,
-   "vol30": 3850998590
-  },
-  {
-   "ts": 1795219200,
-   "date": "2026-11-21",
-   "verdict": "weakening",
-   "claims": {
-    "demand": "weakening",
-    "pricing": "holding",
-    "capture": "holding",
-    "deflation": "holding",
-    "liquidity": "broken",
-    "stablecoins": "holding"
-   },
-   "values": {
-    "demand": -0.0355431446741854,
-    "pricing": 18.06053273692546,
-    "capture": 0.22809850195947368,
-    "deflation": 0.21644882941483537,
-    "liquidity": -0.3248895080208444,
-    "stablecoins": 0.13859459949381425
-   },
-   "coverage": 0.21644882941483537,
-   "vol30": 4108605271
-  },
-  {
-   "ts": 1795824000,
-   "date": "2026-11-28",
+   "ts": 1795910400,
+   "date": "2026-11-29",
    "verdict": "weakening",
    "claims": {
     "demand": "holding",
@@ -1013,19 +1013,19 @@
     "stablecoins": "holding"
    },
    "values": {
-    "demand": 0.08978891690139257,
-    "pricing": 18.93987116532087,
-    "capture": 0.1963071696044301,
-    "deflation": 0.19755904888558237,
-    "liquidity": -0.25403168279242794,
-    "stablecoins": 0.16520615421538754
+    "demand": 0.05830114986898538,
+    "pricing": 18.94777267553505,
+    "capture": 0.19751684398700003,
+    "deflation": 0.19616134900104865,
+    "liquidity": -0.20285903288051366,
+    "stablecoins": 0.16594016074302198
    },
-   "coverage": 0.19755904888558237,
-   "vol30": 4243074797
+   "coverage": 0.19616134900104865,
+   "vol30": 4140294553
   },
   {
-   "ts": 1796428800,
-   "date": "2026-12-05",
+   "ts": 1796515200,
+   "date": "2026-12-06",
    "verdict": "holding",
    "claims": {
     "demand": "holding",
@@ -1036,15 +1036,15 @@
     "stablecoins": "holding"
    },
    "values": {
-    "demand": 0.2688221896705225,
-    "pricing": 21.789208180266968,
-    "capture": 0.19209522224047842,
-    "deflation": 0.2836012505574949,
-    "liquidity": -0.19443006400649399,
-    "stablecoins": 0.27110071608487085
+    "demand": 0.27115070485159287,
+    "pricing": 21.23774592533666,
+    "capture": 0.19463942525872507,
+    "deflation": 0.27871446158717955,
+    "liquidity": -0.20389384724620752,
+    "stablecoins": 0.29193930831106174
    },
-   "coverage": 0.2836012505574949,
-   "vol30": 5078076224
+   "coverage": 0.27871446158717955,
+   "vol30": 5115167136
   }
  ]
 }
