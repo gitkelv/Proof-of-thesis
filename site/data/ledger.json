@@ -434,11 +434,11 @@
   "claims": {
    "demand": "holding",
    "pricing": "holding",
-   "capture": "holding",
+   "capture": "weakening",
    "deflation": "holding",
    "liquidity": "weakening",
    "stablecoins": "holding"
   },
-  "coverage": 0.3552420513632026
+  "coverage": 0.354587821444183
  }
 ]
