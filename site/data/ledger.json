@@ -466,5 +466,18 @@
    "stablecoins": "holding"
   },
   "coverage": 0.34518115441950076
+ },
+ {
+  "asOf": "2026-12-20",
+  "verdict": "Thesis intact",
+  "claims": {
+   "demand": "holding",
+   "pricing": "holding",
+   "capture": "weakening",
+   "deflation": "holding",
+   "liquidity": "weakening",
+   "stablecoins": "holding"
+  },
+  "coverage": 0.3410602415890936
  }
 ]
